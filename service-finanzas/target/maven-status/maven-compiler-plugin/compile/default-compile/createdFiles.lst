@@ -1,0 +1,5 @@
+com\fichasocial\service_finanzas\model\Finanza.class
+com\fichasocial\service_finanzas\repository\FinanzaRepository.class
+com\fichasocial\service_finanzas\service\FinanzaService.class
+com\fichasocial\service_finanzas\controller\FinanzaController.class
+com\fichasocial\service_finanzas\ServiceFinanzasApplication.class

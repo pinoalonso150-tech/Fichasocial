@@ -1,0 +1,5 @@
+com\fichasocial\service_defuncion\repository\DefuncionRepository.class
+com\fichasocial\service_defuncion\model\Defuncion.class
+com\fichasocial\service_defuncion\controller\DefuncionController.class
+com\fichasocial\service_defuncion\ServiceDefuncionApplication.class
+com\fichasocial\service_defuncion\service\DefuncionService.class

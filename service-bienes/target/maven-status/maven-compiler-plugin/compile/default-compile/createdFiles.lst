@@ -1,0 +1,5 @@
+com\fichasocial\service_bienes\controller\BienController.class
+com\fichasocial\service_bienes\ServiceBienesApplication.class
+com\fichasocial\service_bienes\service\BienService.class
+com\fichasocial\service_bienes\repository\BienRepository.class
+com\fichasocial\service_bienes\model\Bien.class

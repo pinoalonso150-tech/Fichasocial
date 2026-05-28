@@ -1,0 +1,5 @@
+com\fichasocial\service_acceso\ServiceAccesoApplication.class
+com\fichasocial\service_acceso\controller\AccesoController.class
+com\fichasocial\service_acceso\repository\AccesoRepository.class
+com\fichasocial\service_acceso\service\AccesoService.class
+com\fichasocial\service_acceso\model\Acceso.class
